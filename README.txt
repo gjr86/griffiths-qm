@@ -1,0 +1,1 @@
+assorted problems from Griffiths Intro to Quantum Mechanics textbook
